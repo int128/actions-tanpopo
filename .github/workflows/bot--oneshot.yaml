@@ -30,7 +30,7 @@ jobs:
       - run: corepack enable
       - run: pnpm i --prod
 
-      - uses: int128/aws-kms-github-app-token-action@244b9e7f5e76581cdb9310748263980b9da63f8a # v0.3.0
+      - uses: int128/aws-kms-github-app-token-action@47a2614a37d7c1542be801f0536e36e9884028d5 # v0.9.0
         id: token
         with:
           role-to-assume: ${{ secrets.APP_AWS_IAM_ROLE_ARN }}
