@@ -38,7 +38,7 @@ jobs:
           INPUT_TASKS: example
           INPUT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: int128/label-action@90503f6bb517c831a74fac7af3fad60b03d1fe96 # v1.50.0
+      - uses: int128/label-action@8478adbe9ddb1fb672743570e5e65e061fbdb0f1 # v1.52.0
         id: require-smoke-test
         with:
           match-labels: |
