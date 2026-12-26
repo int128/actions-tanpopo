@@ -24,7 +24,7 @@
     "@types/node": "24.19.5",
     "mastra": "1.44.1",
     "pnpm": "12.18.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": "24.x"
